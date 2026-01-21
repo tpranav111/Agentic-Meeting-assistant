@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "source": "transcripts\\meeting-2025-02-14.txt",
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "processed_at": "2026-01-21T03:08:26.393049Z",
+    "meeting_date": "2025-02-14",
+    "token_count": 290,
+    "timings_sec": {
+      "summary": 54.056,
+      "action_items": 0.004,
+      "follow_ups": 0.0,
+      "total": 54.12
+    }
+  },
+  "summary": {
+    "SUMMARY": [
+      "Finalizing the Q1 roadmap by March 15."
+    ],
+    "DECISIONS": [
+      "Priya owns the onboarding screens.",
+      "Alex needs design specs by Feb 28.",
+      "Jordan needs to fix the activation funnel drop-off by next Friday.",
+      "Mei needs to deliver the design specs by Feb 25 and confirm the color palette.",
+      "Alex needs to add a tooltip walkthrough in onboarding.",
+      "Jordan needs to add a tooltip walkthrough in onboarding.",
+      "Mei needs to update the event tracking for the new copy.",
+      "Jordan needs to provide activation analysis by Feb 21.",
+      "Priya needs to confirm the legal review requirement by Feb 26."
+    ],
+    "RISKS": [],
+    "OPEN QUESTIONS": [
+      "Do we need legal review for the new copy?",
+      "Do we need an analytics tracking lag?",
+      "Thank you for your attention. Please let me know if there is anything else I"
+    ]
+  },
+  "action_items": [
+    {
+      "description": "draft onboarding implementation plan by March 1",
+      "owner": "Alex",
+      "due_date": "March 1",
+      "confidence": 0.4,
+      "evidence": "Priya: Action item: Alex to draft onboarding implementation plan by March 1."
+    },
+    {
+      "description": "share updated design mocks by Feb 25",
+      "owner": "Mei",
+      "due_date": "Feb 25",
+      "confidence": 0.4,
+      "evidence": "Mei: Action item: Mei to share updated design mocks by Feb 25."
+    },
+    {
+      "description": "provide activation analysis by Feb 21",
+      "owner": "Jordan",
+      "due_date": "Feb 21",
+      "confidence": 0.4,
+      "evidence": "Jordan: Action item: Jordan to provide activation analysis by Feb 21."
+    },
+    {
+      "description": "confirm legal review requirement by Feb 26",
+      "owner": "Priya",
+      "due_date": "Feb 26",
+      "confidence": 0.4,
+      "evidence": "Priya: Action item: Priya to confirm legal review requirement by Feb 26."
+    }
+  ],
+  "follow_up_questions": []
+}

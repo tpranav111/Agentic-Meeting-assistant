@@ -1,0 +1,11 @@
+2026-01-20 00:01:29,939 INFO meeting_agent.llm - Loading tokenizer for model Qwen/Qwen2.5-0.5B-Instruct
+2026-01-20 00:01:30,825 DEBUG urllib3.connectionpool - Starting new HTTPS connection (1): huggingface.co:443
+2026-01-20 00:01:31,080 DEBUG urllib3.connectionpool - https://huggingface.co:443 "GET /api/models/Qwen/Qwen2.5-0.5B-Instruct HTTP/1.1" 200 7390
+2026-01-20 00:01:31,088 INFO meeting_agent.llm - Loading model Qwen/Qwen2.5-0.5B-Instruct
+2026-01-20 00:01:31,088 WARNING meeting_agent.llm - accelerate not installed; ignoring device_map=auto and loading on default device
+Device set to use cpu
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+C:\Users\Pranav Thorat\Desktop\LangC\meeting_agent\llm.py:71: LangChainDeprecationWarning: The class `HuggingFacePipeline` was deprecated in LangChain 0.0.37 and will be removed in 1.0. An updated version of the class exists in the `langchain-huggingface package and should be used instead. To use it run `pip install -U `langchain-huggingface` and import as `from `langchain_huggingface import HuggingFacePipeline``.
+  llm = HuggingFacePipeline(pipeline=gen)
+2026-01-20 00:01:34,260 INFO meeting_agent.pipeline - Planning mode stuff for C:\Users\Pranav Thorat\Desktop\LangC\transcripts_watch\meeting-2025-03-02.txt (tokens=186)
+2026-01-20 00:02:29,091 INFO meeting_agent.watch - Watching C:\Users\Pranav Thorat\Desktop\LangC\transcripts_watch with watchdog

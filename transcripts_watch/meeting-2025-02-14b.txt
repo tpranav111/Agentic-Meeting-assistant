@@ -1,0 +1,18 @@
+﻿Meeting Title: Q1 Roadmap Sync
+Date: 2025-02-14
+Attendees: Priya, Alex, Jordan, Mei
+
+Priya: We need to finalize the Q1 roadmap. The goal is to ship the onboarding redesign by March 15.
+Alex: I can own the onboarding screens, but I need design specs by Feb 28.
+Mei: I will deliver the design specs by Feb 25 and confirm the color palette.
+Jordan: We also need to fix the activation funnel drop-off. I can analyze the top 3 issues by next Friday.
+Priya: Let's decide that we will deprecate the legacy signup flow on March 20.
+Alex: We should add a tooltip walkthrough in onboarding. Risk is scope creep if we add too many steps.
+Mei: Open question: do we need legal review for the new copy?
+Jordan: Another risk: analytics tracking might lag the release if we do not update events early.
+Priya: Action item: Alex to draft onboarding implementation plan by March 1.
+Mei: Action item: Mei to share updated design mocks by Feb 25.
+Jordan: Action item: Jordan to provide activation analysis by Feb 21.
+Priya: Action item: Priya to confirm legal review requirement by Feb 26.
+
+Wrap-up: We aligned on dates and owners.

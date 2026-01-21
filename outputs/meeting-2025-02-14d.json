@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "source": "transcripts\\meeting-2025-02-14d.txt",
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "processed_at": "2026-01-21T03:11:19.051019Z",
+    "meeting_date": "2025-02-14",
+    "token_count": 290,
+    "timings_sec": {
+      "summary": 152.282,
+      "action_items": 0.001,
+      "follow_ups": 0.0,
+      "total": 152.363
+    }
+  },
+  "summary": {
+    "SUMMARY": [
+      "The Q1 roadmap needs to be finalized by March 15. The goal is to ship the onboarding redesign by March 15. Priya owns the onboarding screens, while Alex needs design specs by February 28. Mei will deliver the design specs by February 25 and confirm the color palette. Jordan will fix the activation funnel drop-off by next Friday. Priya needs to deprecate the legacy signup flow on March 20. Alex needs to add a tooltip walkthrough in onboarding. Mei needs to open a legal review for the new copy. Jordan needs to analyze the top 3 issues by February 21. Priya needs to confirm the legal review requirement by February 26. The Q1 roadmap sync was successfully aligned.",
+      "The Q1 roadmap needs to be finalized by March 15. The goal is to ship the onboarding redesign by March 15. Priya owns the onboarding screens, while Alex needs design specs by February 28. Mei will deliver the design specs by February 25 and confirm the color palette. Jordan will fix the activation funnel drop-off by next Friday. Priya needs to deprecate the legacy signup flow on March 20. Alex needs to add a tooltip walkthrough in onboarding. Mei needs to open a legal review for the new copy. Jordan needs to analyze"
+    ],
+    "DECISIONS": [
+      "Priya owns the onboarding screens",
+      "Alex needs design specs by February 28",
+      "Mei will deliver the design specs by February 25 and confirm the color palette",
+      "Jordan will fix the activation funnel drop-off by next Friday",
+      "Priya needs to deprecate the legacy signup flow on March 20",
+      "Alex needs to add a tooltip walkthrough in onboarding",
+      "Mei needs to open a legal review for the new copy",
+      "Jordan needs to analyze the top 3 issues by February 21",
+      "Priya needs to confirm the legal review requirement by February 26"
+    ],
+    "RISKS": [
+      "Scope creep from adding too many steps in onboarding",
+      "Legal review requirements could cause analytics tracking lagging the release",
+      "Lack of updates to events early in the process"
+    ],
+    "OPEN QUESTIONS": [
+      "Do we need legal review for the new copy?",
+      "Can we update events early without affecting the release date?",
+      "Thank you for your attention. Please let me know if there is anything else I can assist with. [End of Meeting]\ufeff Meeting Title: Q1 Roadmap Sync",
+      "Date: 2025-02-14",
+      "Attendees: Priya, Alex, Jordan, Mei"
+    ]
+  },
+  "action_items": [
+    {
+      "description": "draft onboarding implementation plan by March 1",
+      "owner": "Alex",
+      "due_date": "March 1",
+      "confidence": 0.4,
+      "evidence": "Priya: Action item: Alex to draft onboarding implementation plan by March 1."
+    },
+    {
+      "description": "share updated design mocks by Feb 25",
+      "owner": "Mei",
+      "due_date": "Feb 25",
+      "confidence": 0.4,
+      "evidence": "Mei: Action item: Mei to share updated design mocks by Feb 25."
+    },
+    {
+      "description": "provide activation analysis by Feb 21",
+      "owner": "Jordan",
+      "due_date": "Feb 21",
+      "confidence": 0.4,
+      "evidence": "Jordan: Action item: Jordan to provide activation analysis by Feb 21."
+    },
+    {
+      "description": "confirm legal review requirement by Feb 26",
+      "owner": "Priya",
+      "due_date": "Feb 26",
+      "confidence": 0.4,
+      "evidence": "Priya: Action item: Priya to confirm legal review requirement by Feb 26."
+    }
+  ],
+  "follow_up_questions": []
+}

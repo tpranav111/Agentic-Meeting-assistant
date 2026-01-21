@@ -1,0 +1,27 @@
+[project]
+name = "meeting-agent"
+version = "0.1.0"
+description = "Agentic meeting notes summarizer using LangChain and local Hugging Face LLMs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "langchain>=0.1.16",
+  "langchain-community>=0.0.31",
+  "langchain-huggingface>=0.1.0",
+  "transformers>=4.38.0",
+  "torch>=2.1.0",
+  "pydantic>=1.10,<3",
+  "watchdog>=4.0.0",
+  "accelerate>=0.27.0",
+]
+
+[project.scripts]
+meeting-agent = "meeting_agent.cli:main"
+
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["meeting_agent"]

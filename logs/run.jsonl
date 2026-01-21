@@ -1,0 +1,42 @@
+{"event": "run_start", "run_id": "meeting-2025-02-14-415340094", "path": "transcripts\\meeting-2025-02-14.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14-415340094", "mode": "stuff", "token_count": 290}
+{"event": "run_end", "run_id": "meeting-2025-02-14-415340094", "status": "ok", "token_count": 290, "summary_seconds": 64.993, "action_item_seconds": 0.002, "follow_up_seconds": 0.0, "total_seconds": 65.041, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "meeting-2025-02-14b-415405136", "path": "transcripts\\meeting-2025-02-14b.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14b-415405136", "mode": "stuff", "token_count": 290}
+{"event": "run_end", "run_id": "meeting-2025-02-14b-415405136", "status": "ok", "token_count": 290, "summary_seconds": 34.591, "action_item_seconds": 0.0, "follow_up_seconds": 0.0, "total_seconds": 34.605, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "meeting-2025-02-14c-415439742", "path": "transcripts\\meeting-2025-02-14c.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14c-415439742", "mode": "stuff", "token_count": 290}
+{"event": "run_start", "run_id": "meeting-2025-02-14-415482335", "path": "transcripts\\meeting-2025-02-14.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14-415482335", "mode": "stuff", "token_count": 290}
+{"event": "run_end", "run_id": "meeting-2025-02-14-415482335", "status": "ok", "token_count": 290, "summary_seconds": 54.056, "action_item_seconds": 0.004, "follow_up_seconds": 0.0, "total_seconds": 54.137, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "meeting-2025-02-14b-415536475", "path": "transcripts\\meeting-2025-02-14b.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14b-415536475", "mode": "stuff", "token_count": 290}
+{"event": "run_end", "run_id": "meeting-2025-02-14c-415439742", "status": "ok", "token_count": 290, "summary_seconds": 116.81, "action_item_seconds": 0.003, "follow_up_seconds": 0.0, "total_seconds": 117.001, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "meeting-2025-02-14d-415556749", "path": "transcripts\\meeting-2025-02-14d.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14d-415556749", "mode": "stuff", "token_count": 290}
+{"event": "run_end", "run_id": "meeting-2025-02-14b-415536475", "status": "ok", "token_count": 290, "summary_seconds": 42.556, "action_item_seconds": 0.0, "follow_up_seconds": 0.0, "total_seconds": 42.576, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "meeting-2025-02-14c-415579055", "path": "transcripts\\meeting-2025-02-14c.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14c-415579055", "mode": "stuff", "token_count": 290}
+{"event": "run_end", "run_id": "meeting-2025-02-14c-415579055", "status": "ok", "token_count": 290, "summary_seconds": 41.926, "action_item_seconds": 0.0, "follow_up_seconds": 0.0, "total_seconds": 41.944, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "meeting-2025-02-14d-415621002", "path": "transcripts\\meeting-2025-02-14d.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14d-415621002", "mode": "stuff", "token_count": 290}
+{"event": "run_end", "run_id": "meeting-2025-02-14d-415621002", "status": "ok", "token_count": 290, "summary_seconds": 48.776, "action_item_seconds": 0.0, "follow_up_seconds": 0.0, "total_seconds": 64.828, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "meeting-2025-02-14e-415685839", "path": "transcripts\\meeting-2025-02-14e.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14e-415685839", "mode": "stuff", "token_count": 290}
+{"event": "run_end", "run_id": "meeting-2025-02-14d-415556749", "status": "ok", "token_count": 290, "summary_seconds": 152.282, "action_item_seconds": 0.001, "follow_up_seconds": 0.0, "total_seconds": 152.38, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "meeting-2025-02-14e-415709132", "path": "transcripts\\meeting-2025-02-14e.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14e-415709132", "mode": "stuff", "token_count": 290}
+{"event": "run_end", "run_id": "meeting-2025-02-14e-415709132", "status": "ok", "token_count": 290, "summary_seconds": 8.447, "action_item_seconds": 0.0, "follow_up_seconds": 0.0, "total_seconds": 8.665, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "meeting-2025-02-14f-415717800", "path": "transcripts\\meeting-2025-02-14f.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14f-415717800", "mode": "stuff", "token_count": 290}
+{"event": "run_end", "run_id": "meeting-2025-02-14e-415685839", "status": "ok", "token_count": 290, "summary_seconds": 52.996, "action_item_seconds": 0.0, "follow_up_seconds": 0.0, "total_seconds": 53.073, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "meeting-2025-02-14f-415738915", "path": "transcripts\\meeting-2025-02-14f.txt", "force": true}
+{"event": "plan", "run_id": "meeting-2025-02-14f-415738915", "mode": "stuff", "token_count": 290}
+{"event": "run_end", "run_id": "meeting-2025-02-14f-415738915", "status": "ok", "token_count": 290, "summary_seconds": 51.081, "action_item_seconds": 0.0, "follow_up_seconds": 0.0, "total_seconds": 51.102, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "trans1-415790019", "path": "transcripts\\trans1.txt", "force": true}
+{"event": "plan", "run_id": "trans1-415790019", "mode": "stuff", "token_count": 395}
+{"event": "run_end", "run_id": "meeting-2025-02-14f-415717800", "status": "ok", "token_count": 290, "summary_seconds": 78.352, "action_item_seconds": 0.0, "follow_up_seconds": 0.0, "total_seconds": 78.383, "action_items": 4, "follow_up_questions": 0}
+{"event": "run_start", "run_id": "trans1-415796185", "path": "transcripts\\trans1.txt", "force": true}
+{"event": "plan", "run_id": "trans1-415796185", "mode": "stuff", "token_count": 395}
+{"event": "run_end", "run_id": "trans1-415790019", "status": "ok", "token_count": 395, "summary_seconds": 66.088, "action_item_seconds": 52.879, "follow_up_seconds": 50.947, "total_seconds": 169.958, "action_items": 3, "follow_up_questions": 12}
+{"event": "run_end", "run_id": "trans1-415796185", "status": "ok", "token_count": 395, "summary_seconds": 157.425, "action_item_seconds": 30.796, "follow_up_seconds": 63.736, "total_seconds": 252.06, "action_items": 2, "follow_up_questions": 22}

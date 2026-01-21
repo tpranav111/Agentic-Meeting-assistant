@@ -1,0 +1,61 @@
+Metadata-Version: 2.4
+Name: meeting-agent
+Version: 0.1.0
+Summary: Agentic meeting notes summarizer using LangChain and local Hugging Face LLMs
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: langchain>=0.1.16
+Requires-Dist: langchain-community>=0.0.31
+Requires-Dist: langchain-huggingface>=0.1.0
+Requires-Dist: transformers>=4.38.0
+Requires-Dist: torch>=2.1.0
+Requires-Dist: pydantic<3,>=1.10
+Requires-Dist: watchdog>=4.0.0
+Requires-Dist: accelerate>=0.27.0
+
+# Meeting Agent
+
+Agentic meeting notes summarizer using LangChain and local Hugging Face LLMs.
+
+## What it does
+- Watches a folder for transcripts (txt, md, vtt, srt)
+- Plans a summarization strategy (single pass vs chunked)
+- Generates summary, decisions, risks, and open questions
+- Extracts structured action items with owners and due dates
+- Validates results and produces follow-up questions when info is missing
+- Stores outputs in Markdown, JSON, and SQLite for tracking
+
+## Quick start
+1) Install dependencies
+
+```powershell
+python -m pip install -e .
+```
+
+2) Configure your model and cache (optional)
+
+```powershell
+$env:MEETING_AGENT_MODEL_ID="your-model-id"
+$env:MEETING_AGENT_HF_CACHE_DIR="C:\Users\Pranav Thorat\.cache\huggingface\hub"
+```
+
+3) Run once on a folder
+
+```powershell
+meeting-agent --transcripts-dir .\transcripts --output-dir .\outputs
+```
+
+4) Watch a folder
+
+```powershell
+meeting-agent --watch --transcripts-dir .\transcripts --output-dir .\outputs
+```
+
+## Outputs
+- Markdown: `outputs/<transcript_stem>.md`
+- JSON: `outputs/<transcript_stem>.json`
+- SQLite: `meeting_agent.db`
+
+## Notes
+- The pipeline uses local-only loading for HF models by default.
+- If you have multiple models cached, pick one with `MEETING_AGENT_MODEL_ID`.

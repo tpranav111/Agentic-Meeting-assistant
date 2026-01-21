@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "source": "transcripts\\meeting-2025-02-14b.txt",
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "processed_at": "2026-01-21T03:09:08.981053Z",
+    "meeting_date": "2025-02-14",
+    "token_count": 290,
+    "timings_sec": {
+      "summary": 42.556,
+      "action_items": 0.0,
+      "follow_ups": 0.0,
+      "total": 42.566
+    }
+  },
+  "summary": {
+    "SUMMARY": [
+      "The Q1 roadmap needs to be finalized by March 15. The team needs to finalize the onboarding redesign by February 28. Design specs should be completed by February 25. The activation funnel drop-off needs to be fixed by next Friday. The legacy signup flow should be deprecated on March 20. A tooltip walkthrough should be added in the onboarding. Legal review for the new copy should be done by February 26. The team needs to agree on the date and owner for the implementation plan. The legal review requirement should be addressed by February 26.",
+      "Decision:",
+      "Priya: Deprecate the legacy signup flow"
+    ],
+    "DECISIONS": [],
+    "RISKS": [],
+    "OPEN QUESTIONS": []
+  },
+  "action_items": [
+    {
+      "description": "draft onboarding implementation plan by March 1",
+      "owner": "Alex",
+      "due_date": "March 1",
+      "confidence": 0.4,
+      "evidence": "Priya: Action item: Alex to draft onboarding implementation plan by March 1."
+    },
+    {
+      "description": "share updated design mocks by Feb 25",
+      "owner": "Mei",
+      "due_date": "Feb 25",
+      "confidence": 0.4,
+      "evidence": "Mei: Action item: Mei to share updated design mocks by Feb 25."
+    },
+    {
+      "description": "provide activation analysis by Feb 21",
+      "owner": "Jordan",
+      "due_date": "Feb 21",
+      "confidence": 0.4,
+      "evidence": "Jordan: Action item: Jordan to provide activation analysis by Feb 21."
+    },
+    {
+      "description": "confirm legal review requirement by Feb 26",
+      "owner": "Priya",
+      "due_date": "Feb 26",
+      "confidence": 0.4,
+      "evidence": "Priya: Action item: Priya to confirm legal review requirement by Feb 26."
+    }
+  ],
+  "follow_up_questions": []
+}

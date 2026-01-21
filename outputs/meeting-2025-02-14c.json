@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "source": "transcripts\\meeting-2025-02-14c.txt",
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "processed_at": "2026-01-21T03:09:50.929547Z",
+    "meeting_date": "2025-02-14",
+    "token_count": 290,
+    "timings_sec": {
+      "summary": 41.926,
+      "action_items": 0.0,
+      "follow_ups": 0.0,
+      "total": 41.936
+    }
+  },
+  "summary": {
+    "SUMMARY": [],
+    "DECISIONS": [],
+    "RISKS": [],
+    "OPEN QUESTIONS": []
+  },
+  "action_items": [
+    {
+      "description": "draft onboarding implementation plan by March 1",
+      "owner": "Alex",
+      "due_date": "March 1",
+      "confidence": 0.4,
+      "evidence": "Priya: Action item: Alex to draft onboarding implementation plan by March 1."
+    },
+    {
+      "description": "share updated design mocks by Feb 25",
+      "owner": "Mei",
+      "due_date": "Feb 25",
+      "confidence": 0.4,
+      "evidence": "Mei: Action item: Mei to share updated design mocks by Feb 25."
+    },
+    {
+      "description": "provide activation analysis by Feb 21",
+      "owner": "Jordan",
+      "due_date": "Feb 21",
+      "confidence": 0.4,
+      "evidence": "Jordan: Action item: Jordan to provide activation analysis by Feb 21."
+    },
+    {
+      "description": "confirm legal review requirement by Feb 26",
+      "owner": "Priya",
+      "due_date": "Feb 26",
+      "confidence": 0.4,
+      "evidence": "Priya: Action item: Priya to confirm legal review requirement by Feb 26."
+    }
+  ],
+  "follow_up_questions": []
+}
